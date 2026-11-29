@@ -44,7 +44,7 @@ I build company research and deal analyses the way a research or banking team wo
 
 ## How I work
 
-- **Primary sources:** HKEX company filings, NBS and CFETS data, SEC filings (S-1, 424B4, 10-Q), SEBI and NSE documents (RHP, prospectus, basis of allotment) and company filings. Every figure is recorded with its URL, page and date.
+- **Primary sources:** HKEX company filings, NBS and CFETS data, SEC filings (S-1, 424B4, 10-Q), and SEBI and NSE documents (RHP, prospectus, basis of allotment). Every figure is recorded with its URL, page and date.
 - **Formula-driven Excel:** no hard-coded outputs. Integrity checks sit on a Checks sheet, and the Excel results are matched cell by cell against Python.
 - **Tested:** pytest suites run in GitHub Actions on every push.
 - **Written up for a reader:** initiation notes, one-page tearsheets, pitch decks, IC memos and write-ups that answer the questions an interviewer would ask.
